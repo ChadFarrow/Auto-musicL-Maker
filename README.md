@@ -76,4 +76,5 @@ The tool doesn't download or host the actual audio files - it creates a playlist
 - The app preserves the original channel `<link>` from the source feed (or uses user-provided website URL)
 - The generator sets `podcast:medium` to `musicL` and extracts all `<podcast:remoteItem>` entries found in the source feed
 - A local dev proxy exists at `/api/proxy` to avoid CORS; production uses a Vercel serverless function at `api/proxy.js`
+- Vercel builds only `main` (`vercel.json` `git.deploymentEnabled`, since 2026-12-13): a PR gets no preview, and `.github/workflows/test.yml` runs `npm test` on it. For one branch's preview, add `"<branch>": true` on that branch only. Undo: delete the `git` block.
 - All playlists follow the same XML structure for consistency
