@@ -1,5 +1,11 @@
 {
   "version": 2,
+  "git": {
+    "deploymentEnabled": {
+      "**": false,
+      "main": true
+    }
+  },
   "rewrites": [
     { "source": "/playlist/maker", "destination": "/docs/editor.html" },
     { "source": "/playlist/:path*", "destination": "/docs/:path*" }
